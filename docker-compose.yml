@@ -1,0 +1,12 @@
+services:
+  api:
+    build:
+      context: ./api
+      dockerfile: Dockerfile
+    container_name: api
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./api/.env
+    restart: unless-stopped
+    command: npm run dev
