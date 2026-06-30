@@ -1,5 +1,7 @@
 # Ignorar dependências e pastas de pacotes
 /node_modules/
+**/node_modules/
+node_modules/D"
 
 # Ignorar pastas de builds, binários e arquivos compilados
 /build/
